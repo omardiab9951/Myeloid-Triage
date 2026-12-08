@@ -1,0 +1,233 @@
+column_name,role,reason,available_in_real_data,sheets
+[sheet name],Target,Main label: CML / Non-CML MN / NGS Negative (benign),True,Real Non-CML MN; Real CML; Real NGS Negative
+Clinico-Pathologic Correlation ( CPC ),Leakage,Final written report; contains the diagnosis,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+Myeloid Neoplasm Sub-Category,Target,Diagnosis sub-type (the answer),True,Real Non-CML MN; Synthetic Genomics
+Age,Input,Demographic,True,Real Non-CML MN; Real CML; Real NGS Negative
+Gender,Input,Demographic,True,Real Non-CML MN; Real CML; Real NGS Negative
+Hgb,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+Hct,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+MCV,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+MCH,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+RDW%,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+PLT,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+WBC,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+NEUTRO%,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+LYMPH%,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+MONO%,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+EOSINO%,Input,Routine CBC value,True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+BASO%,Leakage,"Missingness pattern reveals class (filled for CML, ~97% empty otherwise; Step 5)",True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+Myelo%,Leakage,"Missingness pattern reveals class (filled for CML, ~97% empty otherwise; Step 5)",True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+Promyelocyte by Flow Cytometry%,Leakage,"Flow cytometry result (forbidden, Section 4.2)",True,Real Non-CML MN
+BLAST by Flow Cytometry%,Leakage,"Flow cytometry result (forbidden, Section 4.2)",True,Real Non-CML MN; Real CML; Real NGS Negative
+nRBCs / 100 WBCs,Leakage,"Missingness pattern reveals class (filled for CML, ~97% empty otherwise; Step 5)",True,Real Non-CML MN; Real CML; Synthetic Genomics
+Dysplasia,Leakage,Flow-cytometry dysplasia screening per paper (forbidden),True,Real Non-CML MN; Real CML; Real NGS Negative; Synthetic Genomics
+Number of genes with mutations/aberrations,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+Number of mutations/aberrations,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+Number of AML-defining genes with mutations/aberrations,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+ASXL1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+ASXL1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+2nd ASXL1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd ASXL1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd ASXL1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd ASXL1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+BCOR VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+BCOR Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd BCOR VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd BCOR Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CALR VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CALR Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CBFB::MYH11 Variant ID,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CBL VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CBL Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd CBL VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd CBL Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CEBPA VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CEBPA Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd CEBPA VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd CEBPA Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd CEBPA VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd CEBPA Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CSF3R VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+CSF3R Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+DEK::NUP214 Variant ID,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+DNMT3A VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+DNMT3A Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+2nd DNMT3A VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd DNMT3A Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+ETV6 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+ETV6 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+EZH2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+EZH2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd EZH2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd EZH2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+FLT3 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+FLT3 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd FLT3 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd FLT3 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+GATA2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+GATA2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+IDH1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+IDH1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+IDH2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+IDH2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+IKZF1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+IKZF1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+JAK2 Exon 12 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+JAK2 Exon 12 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+JAK2 V617F VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+JAK2 V617F Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+JAK3 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+JAK3 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+KIT VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+KIT Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+KRAS VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+KRAS Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd KRAS VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd KRAS Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+MLLT3::KMT2A Variant ID,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+MPL VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+MPL Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd MPL VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd MPL Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+NF1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+NF1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd NF1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd NF1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+NPM1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+NPM1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+NRAS VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+NRAS Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd NRAS VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd NRAS Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+PHF6 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+PHF6 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+PML::RARA Variant ID,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+PTPN11 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+PTPN11 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd PTPN11 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd PTPN11 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+RUNX1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+RUNX1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+2nd RUNX1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd RUNX1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd RUNX1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd RUNX1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+4th RUNX1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+4th RUNX1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+RUNX1::RUNX1T1 Variant ID,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+SETBP1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+SETBP1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+SF3B1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+SF3B1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd SF3B1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd SF3B1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd SF3B1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd SF3B1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+SRSF2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+SRSF2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd SRSF2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd SRSF2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+STAG2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+STAG2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd STAG2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd STAG2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd STAG2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd STAG2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+TET2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+TET2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+2nd TET2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd TET2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd TET2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd TET2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+4th TET2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+4th TET2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+TP53 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+TP53 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd TP53 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd TP53 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd TP53 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+3rd TP53 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+4th TP53 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+4th TP53 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+U2AF1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+U2AF1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN; Real CML
+2nd U2AF1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd U2AF1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+WT1 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+WT1 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+ZRSR2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+ZRSR2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd ZRSR2 VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+2nd ZRSR2 Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real Non-CML MN
+Meta%,Leakage,"Missingness pattern reveals class (filled for CML, ~97% empty otherwise; Step 5)",True,Real CML; Real NGS Negative; Synthetic Genomics
+"""p210 M-bcr"" BCR::ABL1 Fusion Transcripts IS%",Leakage,Molecular / genetic / CML history result (forbidden),True,Real CML
+ABL1 Kinase Domain Mutation VAF%,Leakage,Molecular / genetic / CML history result (forbidden),True,Real CML
+ABL1 Kinase Domain Mutation Amino Acid Changes,Leakage,Molecular / genetic / CML history result (forbidden),True,Real CML
+NGS Myeloid Driver Mutations/Aberrations,Leakage,Molecular / genetic / CML history result (forbidden),True,Real NGS Negative
+Bands%,Input,Blood smear finding,False,Synthetic Genomics
+Promyelocytes%,Input,Blood smear finding,False,Synthetic Genomics
+Immature Mono Nuclear Cells (IMNC-%),Input,Blood smear finding,False,Synthetic Genomics
+BLASTS%,Input,Blood smear finding,False,Synthetic Genomics
+Teardrop-RBCs,Input,Blood smear finding,False,Synthetic Genomics
+Atypical Lymph,Input,Blood smear finding,False,Synthetic Genomics
+Toxic Granulations,Input,Blood smear finding,False,Synthetic Genomics
+Plt  Clumps,Input,Blood smear finding,False,Synthetic Genomics
+Giant Plt ,Input,Blood smear finding,False,Synthetic Genomics
+CML History,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+Current Major BCR::ABL1 Fusion Transcripts Status_x0018__x0005_n_x0000__x0001__x0000__x0000__x0000_2_x0002_2Current Major BCR::ABL1 Fusion Transcripts Results,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+Current Major BCR::ABL1 Fusion Transcripts Results_x0018__x0005_s_x0000__x0001__x0000__x0000__x0000_ _x0001_ BCR::ABL1 Kinase Domain Mutation	_x0005_)_x0000__x0000__x0000__x0016__x0001__x0016_KAT6A::CREBBP,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+Current ABL1 Copies,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+Previous Major BCR::ABL1 Fusion Transcripts Status,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+Previous Major BCR::ABL1 Fusion Transcripts Results,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+Previous ABL1 Copies,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+BCR::ABL1 Kinase Domain Mutation,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+CML-associated Chromosomal Abnormalities,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+ASXL1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+BCOR,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+BCORL1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+CALR,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+CBFB::MYH11,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+CBL,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+CEBPA,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+CSF3R,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+CUX1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+DDX41,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+"DNMT3A ""R882""",Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+DNMT3A-Others,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+ETV6,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+EZH2,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+FLT3,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+GATA2,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+GATA2::MECOM,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+GNAS,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+IDH1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+IDH2,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+IKZF1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+JAK2 V617F,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+JAK3,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+KAT6A::CREBBP,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+KIT,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+KRAS,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+MLLT3::KMT2A,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+MPL,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+NF1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+NPM1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+NRAS,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+PHF6,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+PML::RARA,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+PTPN11,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+RAD21,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+RUNX1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+RUNX1::RUNX1T1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+SETBP1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+SF3B1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+SMC1A,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+SMC3,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+SRSF2,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+STAG2,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+TET2,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+TP53-Multi-Hit,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+TP53-Single-VAF-Less-Than-50%,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+U2AF1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+WT1,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
+ZRSR2,Leakage,Molecular / genetic / CML history result (forbidden),False,Synthetic Genomics
